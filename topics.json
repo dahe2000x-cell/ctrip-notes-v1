@@ -849,7 +849,7 @@
     "mustNotWrite": "伪亲历",
     "imageNeeds": "封面竖图",
     "status": "已用",
-    "usedDate": "2026-08-11",
+    "usedDate": "2026-12-29",
     "_score": 0,
     "createdAt": "2026-07-30",
     "priority": "新增"
@@ -1221,7 +1221,7 @@
     "mustNotWrite": "伪亲历",
     "imageNeeds": "封面竖图",
     "status": "已用",
-    "usedDate": "2026-08-10",
+    "usedDate": "2026-12-29",
     "_score": 0,
     "createdAt": "2026-07-30"
   },
@@ -1617,7 +1617,7 @@
     "mustNotWrite": "伪亲历",
     "imageNeeds": "封面竖图",
     "status": "已用",
-    "usedDate": "2026-08-09",
+    "usedDate": "2026-12-29",
     "_score": 0,
     "createdAt": "2026-07-30"
   },
